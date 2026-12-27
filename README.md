@@ -1,5 +1,6 @@
 # Hospital-Operations-Analytics-Dashboard
-
+Excel dashboard analyzing 100K hospital admissions with PivotTables, slicers, and KPI cards to track outcomes, treatment cost, wait time, and severity across departments and diagnoses.
+Interactive Excel analytics dashboard for hospital operations: patient volume, treatment cost, severity, and outcome analysis using PivotTables and slicers (sample dataset).
 <img width="1905" height="942" alt="Screenshot 2026-12-05 131938" src="https://github.com/user-attachments/assets/3ffc729c-5718-4c0b-b105-002a487fa71b" />
 <img width="1852" height="536" alt="Screenshot 2026-12-05 121701" src="https://github.com/user-attachments/assets/415abc93-9b73-4701-af5b-eb6ac984c049" />
 <img width="1735" height="710" alt="Screenshot 2026-12-05 121731" src="https://github.com/user-attachments/assets/d934f7ee-503a-4880-9807-12f080e86cf9" />
